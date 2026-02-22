@@ -1,0 +1,54 @@
+<style>
+    .overlay{
+        background-color: blue;
+        width:100%;
+        height: 100%;
+        position:absolute;
+        top:0px;
+        left:0px;
+        opacity:0.8;
+        z-index:1;
+        display:none;
+      
+    }
+    .popupbox{
+position:absolute;
+z-index:2;
+background-color:white;
+width:40%
+padding: 20px;
+border-radius:10px;
+left: 10PX;
+text-align:center;
+display:none;
+    }
+</style>
+
+<button onclick="show()">SHOW</button>
+<div class="overlay"></div>
+<div class = "popupbox">
+    <p>
+        That first night, the winds shift, and an easterly wind brings extremely cold, dry gusts that toss the sea and freeze the ground. It howls down the chimneys of the Hockens’ home and rattles the cottage roof. As the Hocken family sleeps, the room grows chill, and Nat seeks warmth by drawing the blanket closer to him and his wife. About two o’clock in the morning, Nat hears a tapping at his bedroom window. When the tapping continues, Nat gets up to investigate. As he opens the window, a bird flutters in and jabs at his hands before flying back over the roof. He closes the window and returns to bed, wondering why a bird would forage for food or shelter at this time of night. The bird was frightened, he thinks, which is why it attacked him. Nat dozes back to sleep, but another tapping begins, more insistent this time. Nat’s wife awakens at the sound and asks him to stop whatever is making the noise. When Nat opens the window again, there are more birds. They swarm Nat and viciously attack his face. He shouts and flaps his arms at them, shooing them out of the window once more. He asks his wife if she saw or heard what happened, but she only mutters sleepily. 
+
+    </p>
+    <button onclick="closepopup()">
+        close
+ </button>
+</div>
+<script>
+    //popup overlay
+    //popup box
+    var popupoverlay = document.querySelector(".overlay")
+    var popupbox=document.querySelector(".popupbox")
+    function show()
+    {
+ popupbox.style.display="block"
+ popupoverlay.style.display="block"
+    }
+    function closepopup()
+    {
+        popupbox.style.display="none"
+popupoverlay.style.display="none"
+    }
+
+</script>
